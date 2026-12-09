@@ -1,20 +1,20 @@
 {
-  "name": "gethwp",
-  "package": "gethwp",
-  "version": "1.0.0",
-  "title": "مكتبة gethwp — مكتبة gethwp للغة APL للغة APL",
-  "description": "مكتبة gethwp للغة APL. كلمات عربية للغة APL تلف حزمة gethwp.",
-  "entry": "gethwp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gethwp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gethwp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gethwp"
+ "name": "gethwp",
+ "package": "gethwp",
+ "version": "1.0.0",
+ "title": "مكتبة gethwp للغة APL",
+ "description": "مكتبة gethwp للغة APL. كلمات عربية للغة APL تلف حزمة gethwp.",
+ "entry": "gethwp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gethwp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gethwp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gethwp"
 }
