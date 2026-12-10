@@ -3,7 +3,7 @@
  "package": "gethwp",
  "version": "1.0.0",
  "title": "مكتبة gethwp للغة APL",
- "description": "مكتبة gethwp للغة APL. كلمات عربية للغة APL تلف حزمة gethwp.",
+ "description": "استخراج النص من ملفات HWP الكورية بأسماء عربية: قراءة المقاطع والصيغتين.",
  "entry": "gethwp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
